@@ -232,4 +232,20 @@ class GumballMachineTest {
             machine.getState() == GumballMachine.State.READY
         );
     }
+    @Test
+    void testRegressionLastGumballMustClearCoin() {
+        GumballMachine machine = new GumballMachine(1);
+
+        assertEquals(GumballMachine.State.IDLE, machine.getState());
+
+        assertTrue(machine.insertCoin());
+        assertEquals(GumballMachine.State.READY, machine.getState());
+
+        assertTrue(machine.turnCrank());
+
+        assertEquals(GumballMachine.State.SOLD_OUT, machine.getState());
+        assertEquals(0, machine.getGumballs());
+        assertEquals(1, machine.getDispensed());
+        assertFalse(machine.hasCoin());
+    }
 }
