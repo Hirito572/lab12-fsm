@@ -9,6 +9,42 @@
 - **Java:** OpenJDK 25.0.2
 - **Maven:** Apache Maven 3.9.12
 
+## Орчны хувилбарын мэдээлэл
+
+### Java version
+
+Команд:
+
+```bash
+java -version
+```
+
+Гаралт:
+
+```text
+openjdk version "25.0.2" 2026-01-20
+OpenJDK Runtime Environment Homebrew (build 25.0.2)
+OpenJDK 64-Bit Server VM Homebrew (build 25.0.2, mixed mode, sharing)
+```
+
+### Maven version
+
+Команд:
+
+```bash
+mvn -version
+```
+
+Гаралт:
+
+```text
+Apache Maven 3.9.12 (848fbb4bf2d427b72bdb2471c22fced7ebd9a7a1)
+Maven home: /opt/homebrew/Cellar/maven/3.9.12/libexec
+Java version: 25.0.2, vendor: Homebrew, runtime: /opt/homebrew/Cellar/openjdk/25.0.2/libexec/openjdk.jdk/Contents/Home
+Default locale: en_US, platform encoding: UTF-8
+OS name: "mac os x", version: "27.2.1", arch: "aarch64", family: "mac"
+```
+
 ## A хэсэг — Finite State Machine (FSM)
 
 ### Төлөвүүд
